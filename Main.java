@@ -7,4 +7,7 @@ class Main {
     public static void printMessage() {
         System.out.println("Привет из метода printMessage!");
     }
+    public static void RUTMIIT() {
+        System.out.println("О Боже, я в МИИТе!");
+    }
 }
